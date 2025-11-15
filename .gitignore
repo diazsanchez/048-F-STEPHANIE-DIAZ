@@ -1,0 +1,34 @@
+node_modules/
+test-results/
+/.idea/
+.vscode/
+*.log
+dist/
+coverage/
+npm-debug.log*
+package-lock.json
+playwright-report/
+# Node
+node_modules/
+
+# Playwright artifacts
+test-results/
+playwright-report/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# Editor directories
+.vscode/
+
+# Optional: local npm cache
+.npm
